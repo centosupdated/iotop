@@ -1,7 +1,7 @@
 %{!?python_sitelib: %global python_sitelib %(%{__python} -c "from distutils.sysconfig import get_python_lib; print get_python_lib()")}
 Name: iotop
 Version: 0.6
-Release: 1%{?dist}
+Release: 2%{?dist}
 Summary: Top like utility for I/O       
 
 Group: Applications/System          
@@ -45,6 +45,9 @@ rm -rf $RPM_BUILD_ROOT
 %{python_sitelib}/*
 
 %changelog
+* Fri Dec 27 2013 Daniel Mach <dmach@redhat.com> - 0.6-2
+- Mass rebuild 2013-12-27
+
 * Wed Mar 29 2013 Michal Hlavinka <mhlavink@redhat.com> - 0.6-1
 - iotop updated to 0.6
 
